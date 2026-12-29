@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: euler-elements-algebra-1822
+scan: {provider: internet-archive, provider_id: "elementsofalgebr00euleuoft", sha256: 52391d816f6d1edff7a9e0bd77864983fe2320f172bd31e3dc50e2b654b73dc7}
