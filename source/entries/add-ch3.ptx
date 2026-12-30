@@ -2,7 +2,252 @@
 <!-- Original: III. Of the Resolution, in Integer Numbers, of Equations of the first Degree, containing two unknown Quantities -->
 <chapter xml:id="add-ch3" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Of the Resolution, in Integer Numbers, of Equations of the first Degree, containing two unknown Quantities</title>
+    <!-- page 530 (PDF 564) -->
+    <!-- Original: [APPENDIX TO CHAP. I.] (in small capitals, under the title; Chap. I. of Part II) -->
     <p>
-        Not yet transcribed (printed pages 530-534).
+        [Appendix to <xref ref="p2-ch1" text="custom">Chap. I.</xref>]
     </p>
+
+    <!-- Original: Art. 42 -->
+    <paragraphs xml:id="add-ch3-art-42">
+        <title>42</title>
+        <p>
+            When we have to resolve an equation of this form,
+            <md>
+                <mrow>ax - by = c,</mrow>
+            </md>
+            in which <m>a</m>, <m>b</m>, <m>c</m>, are given integer numbers, positive, or
+            negative, and in which the two unknown quantities, <m>x</m> and <m>y</m>,
+            must also be integers, it is sufficient to know one solution,
+            in order to deduce with ease all the other solutions that are
+            possible.
+        </p>
+        <p>
+            For, suppose we know that these values, <m>x = \alpha</m>, and
+            <m>y = \beta</m>, satisfy the conditions of the equation proposed, <m>\alpha</m> and
+            <m>\beta</m> being any integer numbers, we shall then have <m>a\alpha - b\beta = c</m>;
+            and, consequently,
+            <md>
+                <mrow>ax - by = a\alpha - b\beta, \text{ or } a(x - \alpha) - b(y - \beta) = 0;</mrow>
+            </md>
+            whence we find <m>\frac{x - \alpha}{y - \beta} = \frac{b}{a}</m>. Let us reduce the fraction
+            <m>\frac{b}{a}</m> to its least terms, and supposing, in consequence of this
+            reduction, that it becomes <m>\frac{b'}{a'}</m>, where <m>b'</m> and <m>a'</m> will be prime
+            to one another, it is evident that the equation,
+            <md>
+                <mrow>\frac{x - \alpha}{y - \beta} = \frac{b'}{a'},</mrow>
+            </md>
+            could not subsist, on the supposition of <m>x - \alpha</m>, and <m>y - \beta</m>,
+            being integers, unless we have <m>x - \alpha = mb'</m>, and <m>y - \beta = ma'</m>,
+            <m>m</m> being any integer number; so that we shall have, in
+            general, <m>x = \alpha + mb'</m>, and <m>y = \beta + ma'</m>; <m>m</m> being an indeterminate integer.
+        </p>
+        <p>
+            Now, as we may take <m>m</m> either positive, or negative, it is
+            easy to perceive, that we may always determine the number
+            <m>m</m> in such a manner, that the value of <m>x</m> may not be greater
+            than <m>\frac{b'}{2}</m>, or that of <m>y</m> not greater than <m>\frac{a'}{2}</m>, (abstracting from
+            the signs of these quantities); whence it follows, that if the
+            <!-- page 531 (PDF 565) -->
+            given equation <m>ax - by = c</m>, is resolvible in integer numbers,
+            and we successively substitute for <m>x</m> all the integer
+            numbers, positive as well as negative, contained between
+            these two limits <m>\frac{b'}{2}</m>, and <m>\frac{-b'}{2}</m>, we shall necessarily find one
+            that will satisfy this equation: and we shall likewise find
+            a satisfactory value of <m>y</m> among<!-- the n of "among" is broken in the print and looks like "ri" --> the positive, or negative
+            whole numbers, contained between the limits <m>\frac{a'}{2}</m>, and <m>\frac{-a'}{2}</m>.
+        </p>
+        <p>
+            By these means we may find the first solution of the
+            equation proposed; after which, we shall have all the others
+            by the preceding formul&#xE6;.
+        </p>
+    </paragraphs>
+
+    <!-- Original: Art. 43 -->
+    <paragraphs xml:id="add-ch3-art-43">
+        <title>43</title>
+        <p>
+            But, without employing the method of trial, which
+            we have now proposed, and which would sometimes be very
+            laborious, we may make use of the very simple and direct
+            method explained in <xref ref="p2-ch1" text="custom">Chap. I.</xref> of the preceding Treatise, or of
+            the following method.
+        </p>
+        <p>
+            <em>First</em>, if the numbers <m>a</m> and <m>b</m> are not prime to each other,
+            the equation cannot subsist in integer numbers, unless the
+            given number, <m>c</m>, be divisible by the greatest common
+            measure of <m>a</m> and <m>b</m>. Supposing, therefore, the division
+            performed, and expressing the quotients by <m>a'</m>, <m>b'</m>, <m>c'</m>, we
+            shall have to resolve the equation,
+            <md>
+                <mrow>a'x - b'y = c',</mrow>
+            </md>
+            where <m>a'</m> and <m>b'</m> are prime to each other.
+        </p>
+        <p>
+            <em>Secondly</em>, if we can find values of <m>p</m> and <m>q</m> that satisfy the
+            equation, <m>a'p - b'q = \pm 1</m>, we may resolve the preceding
+            equation; for it is evident that, by multiplying these values
+            by <m>\pm c'</m>, we shall have values that will satisfy the equation,
+            <md>
+                <mrow>a'x - b'y = c';</mrow>
+            </md>
+            that is to say, we shall have
+            <md>
+                <mrow>x = \pm pc', \text{ and } y = \pm qc'.</mrow>
+            </md>
+        </p>
+        <p>
+            Now, the equation <m>a'p - b'q = \pm 1</m> is always resolvible
+            in integers, as we have demonstrated, Art. 23<!-- XREF: add-ch2, Art. 23 -->; and, in order
+            to find the least values of <m>p</m> and <m>q</m> that can satisfy it, we shall
+            only have to convert the fraction <m>\frac{b'}{a'}</m>, into a continued fraction
+            by the method of Art. 4<!-- XREF: add-ch1, Art. 4 -->, and then deduce from it a
+            series of <em>principal</em> fractions, converging to the same fraction,
+            <m>\frac{b'}{a'}</m>, by the formul&#xE6; of Art. 10<!-- XREF: add-ch1, Art. 10 -->; the last of these fractions
+            will be the same fraction <m>\frac{b'}{a'}</m>; and if we represent the last
+            <!-- page 532 (PDF 566) -->
+            but one by <m>\frac{p}{q}</m>, we shall have, by the law of these fractions,
+            (Art. 12<!-- XREF: add-ch1, Art. 12 -->) <m>a'p - b'q = \pm 1</m>; the upper sign being for the
+            case, in which the rank of the fraction is <em>even</em>, and the under
+            for that in which it is <em>odd</em>.
+        </p>
+        <p>
+            These values of <m>p</m> and <m>q</m> being thus known, we shall first
+            have <m>x = \pm pc'</m>, and <m>y = \pm qc'</m>, and then taking these values
+            for <m>\alpha</m> and <m>\beta</m>, we shall have, in general, (<xref ref="add-ch3-art-42" text="custom">Art. 42</xref>),
+            <md>
+                <mrow>x = \pm pc' + mb', \quad y = \pm qc' + ma',</mrow>
+            </md>
+            expressions which necessarily include all the solutions of the
+            given equation that are possible in integer numbers.
+        </p>
+        <p>
+            That we may leave no obstacle to the practice of this
+            method, we shall observe, that although the numbers <m>a</m> and
+            <m>b</m> may be positive, or negative, we may notwithstanding
+            take them always positive, provided we give contrary signs
+            to <m>x</m>, when <m>a</m> is negative, and to <m>y</m>, when <m>b</m> is negative.
+        </p>
+    </paragraphs>
+
+    <!-- Original: Art. 44 (run-in "Example.") -->
+    <paragraphs xml:id="add-ch3-art-44">
+        <title>44</title>
+        <p>
+            <em>Example.</em> To give an example of the preceding method,
+            we shall take that of Art. 14<!-- XREF: p2-ch1, Art. 14 -->, <xref ref="p2-ch1" text="custom">Chap. I.</xref> of the preceding
+            Treatise, where it is required to resolve the equation,
+            <m>39p = 56q + 11</m>. Changing <m>p</m> into <m>x</m>, and <m>q</m> into <m>y</m>, we shall
+            have <m>39x - 56y = 11</m>.
+        </p>
+        <p>
+            So that we shall make <m>a = 39</m>, <m>b = 56</m>, and <m>c = 11</m>; and
+            as 56 and 39 are already prime to each other, we shall have
+            <m>a' = 39</m>, <m>b' = 56</m>, <m>c' = 11</m>. We must therefore reduce the
+            fraction <m>\frac{b'}{a'} = \frac{56}{39}</m>, to a continued fraction; and, for this
+            purpose, as we have already done (Art. 20<!-- XREF: add-ch1, Art. 20 -->), we shall make
+            the following calculation;
+            <!-- The continued division is set as an array; the printed rules under each subtrahend are underlines. -->
+            <md>
+                <mrow>\begin{array}{l}
+                39)56(1\\
+                \hphantom{39)}\underline{39}\\
+                \hphantom{39)}17)39(2\\
+                \hphantom{39)17)}\underline{34}\\
+                \hphantom{39)17)3}5)17(3\\
+                \hphantom{39)17)35)}\underline{15}\\
+                \hphantom{39)17)35)1}2)5(2\\
+                \hphantom{39)17)35)12)}\underline{4}\\
+                \hphantom{39)17)35)12)}1)2(2\\
+                \hphantom{39)17)35)12)1)}\underline{2}\\
+                \hphantom{39)17)35)12)1)}0.
+                \end{array}</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- page 533 (PDF 567) -->
+            Then, with the quotients 1, 2, 3, &amp;c. we may form the
+            fractions,
+            <md>
+                <mrow>1,\quad 2,\quad 3,\quad 2,\quad 2,</mrow>
+                <mrow>\tfrac{1}{1},\quad \tfrac{3}{2},\quad \tfrac{10}{7},\quad \tfrac{23}{16},\quad \tfrac{56}{39},</mrow>
+            </md>
+            and the last fraction but one, <m>\frac{23}{16}</m>, will be that which we have
+            expressed in general by <m>\frac{p}{q}</m>; so that we shall have <m>p = 23</m>,
+            <m>q = 16</m>; and, as this fraction is the fourth, and consequently,
+            of an even rank, we must take the upper sign; so that we
+            shall have, in general,
+            <md>
+                <mrow>x \amp = 23 \times 11 + 56m, \text{ and}</mrow>
+                <mrow>y \amp = 16 \times 11 + 39m;</mrow>
+            </md>
+            <m>m</m> being any integer whatever, positive, or negative.
+        </p>
+    </paragraphs>
+
+    <!-- Original: Art. 45 (run-in "Scholium.") -->
+    <paragraphs xml:id="add-ch3-art-45">
+        <title>45</title>
+        <p>
+            <em>Scholium.</em> We owe the first solution of this problem
+            to M. Bachet de Meziriac, who gave it in the second edition
+            of his Mathematical Recreations, entitled <pubtitle>Problemes plaisans
+            et delectables</pubtitle>, &amp;c. The first edition of this work appeared
+            in 1612; but the solution in question is there only announced,
+            and is only found complete in the edition of 1624.
+            The method of M. Bachet is very direct and ingenious, and
+            cannot be rendered more elegant, or more general.
+        </p>
+        <p>
+            I seize with pleasure the present opportunity of doing
+            justice to this learned author, having observed that the mathematicians,
+            who have since resolved the same problem, have
+            never taken any notice of his labors.
+        </p>
+        <p>
+            The method of M. Bachet may be explained in a few
+            words. After having shewn how the solution of equations
+            of the form <m>ax - by = c</m>, (<m>a</m> and <m>b</m> being prime to each
+            other), may be reduced to that of <m>ax - by = \pm 1</m>, he applies
+            to the resolution of this last equation; and, for this
+            purpose, prescribes the same operation with regard to the
+            numbers <m>a</m> and <m>b</m>, as if we wished to find their greatest common
+            divisor, (and this is what we have just done); then
+            calling <m>c</m>, <m>d</m>, <m>e</m>, <m>f</m>, &amp;c. the remainders arising from the different
+            divisions, and supposing, for example, that <m>f</m> is the
+            last remainder, which will necessarily be equal to unity (because
+            <m>a</m> and <m>b</m> are prime to one another, by hypothesis), he
+            makes, when the number of remainders is even, as in the
+            present case,
+            <!-- As printed: the first fraction has the denominator c; the pattern of the others ((delta c -/+ 1)/d, (gamma b +/- 1)/c, (beta a -/+ 1)/b) calls for e. -->
+            <md>
+                <mrow>e \mp 1 = \varepsilon, \frac{\varepsilon d \pm 1}{c} = \delta, \frac{\delta c \mp 1}{d} = \gamma, \frac{\gamma b \pm 1}{c} = \beta,</mrow>
+                <mrow>\frac{\beta a \mp 1}{b} = \alpha;</mrow>
+            </md>
+            <!-- page 534 (PDF 568) -->
+            and these last numbers <m>\beta</m>, and <m>\alpha</m>, will be the least values of
+            <m>x</m> and <m>y</m>.
+        </p>
+        <p>
+            If the number of the remainders were odd, <m>g</m> for instance
+            being the last remainder <m>= 1</m>, then we must make
+            <!-- The page shows a speck above the e of zeta e; read as e. -->
+            <!-- As printed: the denominator of (epsilon d +/- 1) is c, where the pattern calls for e (as on PDF 567). -->
+            <md>
+                <mrow>f \pm 1 = \zeta, \frac{\zeta e \mp 1}{f} = \varepsilon, \frac{\varepsilon d \pm 1}{c} = \delta, \text{ \&amp;c.}</mrow>
+            </md>
+        </p>
+        <p>
+            It is easy to see that this method is fundamentally the
+            same as that of <xref ref="p2-ch1" text="custom">Chap. I.</xref>; but it is less convenient, because
+            it requires divisions. Those who are curious in such speculations,
+            will see with pleasure, in the work of M. Bachet, the
+            artifices which he has employed to arrive at the foregoing
+            Rule, and to deduce from it a complete solution of equations
+            of the form, <m>ax - by = c</m>.
+        </p>
+    </paragraphs>
 </chapter>
