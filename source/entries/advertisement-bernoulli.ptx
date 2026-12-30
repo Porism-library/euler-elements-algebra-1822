@@ -1,7 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xml:id="advertisement-bernoulli" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Advertisement by M. Bernoulli, the French Translator</title>
+    <!-- page xxv (PDF 29) -->
+    <!-- The heading is printed in capitals: ADVERTISEMENT BY M. BERNOULLI, THE FRENCH TRANSLATOR. The first word of the text is set in small capitals (THE). -->
     <p>
-        Not yet transcribed (printed pages xxv-xxvi).
+        The Treatise of Algebra, which I have undertaken to translate, was published in German, 1770, by the Royal Academy of Sciences at Petersburg.
+        To praise its merits, would almost be injurious to the celebrated name of its author; it is sufficient to read a few pages, to perceive, from the perspicuity with which every thing is explained, what advantage beginners may derive from it.
+        Other subjects are the purpose of this advertisement.
+    </p>
+    <p>
+        I have departed from the division which is followed in the original, by introducing, in the first volume of the French translation, the first Section of the Second Volume of the original, because it completes the analysis of determinate quantities.
+        The reason for this change is obvious: it not only favours the natural division of Algebra into determinate and indeterminate analysis; but it was necessary to preserve some equality in the size of the two volumes, on account of the additions which are subjoined to the Second Part.
+    </p>
+    <p>
+        The reader will easily perceive that those additions come from the pen of M. De la Grange; indeed, they formed one of the principal reasons that engaged me in this translation.
+        I am happy in being the first to shew more generally to mathematicians, to what a pitch of perfection two of our most illustrious mathematicians have lately carried a branch of analysis but little known, the researches of which are attended with many difficulties, and, on the confession even of these great men, present the most <!-- The page shows a raised speck between "most" and "difficult", a stray mark of the press, not punctuation. --> difficult problems that they have ever resolved.
+    </p>
+    <!-- page xxvi (PDF 30) -->
+    <p>
+        I have endeavoured to translate this algebra in the style best suited to works of the kind.
+        My chief anxiety was to enter into the sense of the original, and to render it with the greatest perspicuity.
+        Perhaps I may presume to give my translation some superiority over the original, because that work having been dictated, and admitting of no revision from the author himself, it is easy to conceive that in many passages it would stand in need of correction.
+        If I have not submitted to translate literally, I have not failed to follow my author step by step; I have preserved the same divisions in the articles, and it is only in so few places that I have taken the liberty of suppressing some details of calculation, and inserting one or two lines of illustration in the text, that I believe it unnecessary to enter into an explanation of the reasons by which I was justified in doing so.
+    </p>
+    <p>
+        Nor shall I take any more notice of the notes which I have added to the first part.
+        They are not so numerous as to make me fear the reproach of having unnecessarily increased the volume; and they may throw light on several points of mathematical history, as well as make known a great number of Tables that are of subsidiary utility.
+    </p>
+    <p>
+        With respect to the correctness of the press, I believe it will not yield to that of the original.
+        I have carefully compared all the calculations, and having repeated a great number of them myself, have by those means been enabled to correct several faults beside those which are indicated in the <em>Errata</em>.
     </p>
 </preface>
