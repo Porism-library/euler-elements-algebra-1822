@@ -222,9 +222,8 @@
             <m>a</m> and <m>b</m> are prime to one another, by hypothesis), he
             makes, when the number of remainders is even, as in the
             present case,
-            <!-- As printed: the first fraction has the denominator c; the pattern of the others ((delta c -/+ 1)/d, (gamma b +/- 1)/c, (beta a -/+ 1)/b) calls for e. -->
             <md>
-                <mrow>e \mp 1 = \varepsilon, \frac{\varepsilon d \pm 1}{c} = \delta, \frac{\delta c \mp 1}{d} = \gamma, \frac{\gamma b \pm 1}{c} = \beta,</mrow>
+                <mrow>e \mp 1 = \varepsilon, \frac{\varepsilon d \pm 1}{e} = \delta, \frac{\delta c \mp 1}{d} = \gamma, \frac{\gamma b \pm 1}{c} = \beta,</mrow>
                 <mrow>\frac{\beta a \mp 1}{b} = \alpha;</mrow>
             </md>
             <!-- page 534 (PDF 568) -->
@@ -233,11 +232,10 @@
         </p>
         <p>
             If the number of the remainders were odd, <m>g</m> for instance
-            being the last remainder <m>= 1</m>, then we must make
+            being the last remainder <m>= 1</m>, then we must make<fn xml:id="add-ch3-corrected-1">The original prints <m>c</m> in the denominator of <m>\frac{\varepsilon d \pm 1}{c}</m>, an apparent misprint for <m>e</m>. The pattern of the rule, set by <m>\frac{\zeta e \mp 1}{f}</m> just before it and by the even case, divides <m>\varepsilon d \pm 1</m> by the next remainder <m>e</m>.</fn>
             <!-- The page shows a speck above the e of zeta e; read as e. -->
-            <!-- As printed: the denominator of (epsilon d +/- 1) is c, where the pattern calls for e (as on PDF 567). -->
             <md>
-                <mrow>f \pm 1 = \zeta, \frac{\zeta e \mp 1}{f} = \varepsilon, \frac{\varepsilon d \pm 1}{c} = \delta, \text{ \&amp;c.}</mrow>
+                <mrow>f \pm 1 = \zeta, \frac{\zeta e \mp 1}{f} = \varepsilon, \frac{\varepsilon d \pm 1}{e} = \delta, \text{ \&amp;c.}</mrow>
             </md>
         </p>
         <p>
