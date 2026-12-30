@@ -1,0 +1,10 @@
+entry: s1-ch1
+decisions:
+  - pdf_page: 35
+    where: "top of the chapter, SECTION I heading above CHAP. I"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: dropped
+    note: "new rule. The page prints 'SECTION I. / Of the different Methods of calculating Simple Quantities.' directly above CHAP. I; main.ptx has no Section division, so it was left out. It now opens this first chapter of the Section as a plain p after the title, with an Original comment and without the heading's decorative italics; rule added to conventions.md (Structure, PDF 35). left-out.yml (transcription/entries/s1-ch1) still lists the heading and should drop that line."
+summary: "The one finding (SECTION I heading left out) is fixed: the heading now opens the chapter as a paragraph, and conventions.md has a new rule for Section headings. Both pages otherwise match the scan; nothing in the original looks wrong. Proposed rules: the numbered-article markup is added to conventions.md as proposed (with references into other entries as XREF comments). The raised decimal point conflict is settled for an ordinary point: the raised point is typography, which the fidelity principle lets go, so the conventions rule now writes 0.6666666 in place of 0{\\cdot}6666666."
