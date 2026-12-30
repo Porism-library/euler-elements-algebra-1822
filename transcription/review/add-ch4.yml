@@ -1,0 +1,39 @@
+entry: add-ch4
+decisions:
+  - pdf_page: 568
+    where: "Appendix line under the chapter title: '[APPENDIX TO CHAP. III.'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints the opening bracket with no closing one, and the transcription keeps it that way with a comment. A missing bracket in a heading line is a typographical lapse that would not go on an errata page, and it does not change the sense. Left as printed."
+  - pdf_page: 568
+    where: "Art. 46, display after 'Let us suppose', second line (q = ...)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["c", "e"]
+    note: "The second reviewer was right, and the slip was ours. A close zoom of the archive's full-size photograph shows 'q = c + ex + gx² + kx³ +, &c.': the second letter is an italic e with a clear crossbar, quite unlike the c just before it. This rests on the page itself. It also agrees with the mathematics, since q is the denominator c + ex + gx² + ... of y. So the book has no misprint. The entry now reads 'c + ex', and its READING 1 mark is removed."
+  - pdf_page: 571
+    where: "Art. 48, first line of the page: 'x = ny - az'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: 'x = ny - az'
+    corrected: 'x = ny - cz'
+    prints: '$az$'
+    means: '$cz$'
+    reason: 'The substitution was set up above as $x = ny - cz$, and the argument depends on the factor $c$ in the terms it multiplies.'
+    note: "The page shows an italic a. Art. 48 sets up x = ny - cz on PDF 570, and the whole argument uses the factor c, so only c works. The old 'As printed' comment is removed."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 571
+    where: "Art. 48, last paragraph: 'if y' and c were a common measure β'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints 'were', and the transcription matches it. 'Had' is probably what was meant (compare 'had a common measure α' just above), but this is a wrong word, not a misspelling, and it is not certain enough to count as a typographical slip. Kept as printed."
+summary: "There was one reviewer with four findings, all of them slips on the page itself. Two are sent on as misprints for correction: q = c + cx for c + ex (PDF 568) and x = ny − az for ny − cz (PDF 571). The unclosed bracket in the appendix line and 'were' for 'had' are left as printed. Bash was unavailable, so the pages were checked at 150 dpi only, without zooms."

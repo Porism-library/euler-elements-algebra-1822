@@ -35,9 +35,8 @@
             Let us suppose
             <md>
                 <mrow>p \amp = a + bx + dx^{2} + fx^{3} + hx^{4} +, \text{ \&amp;c.}</mrow>
-                <mrow>q \amp = c + cx + gx^{2} + kx^{3} +, \text{ \&amp;c.}</mrow>
+                <mrow>q \amp = c + ex +gx^{2} + kx^{3} +, \text{ \&amp;c.}</mrow>
             </md>
-            <!-- As printed: q = c + cx + ...; the second coefficient should be e (the denominator above has c + ex + ...). Zoomed at 900 dpi: the page prints c. -->
             and taking <m>x</m> out of both these equations by the ordinary rules
             of Algebra, we shall have a final equation of this form,
             <md>
@@ -162,7 +161,7 @@
             by <m>c</m>; so that we shall only have to seek, by the method of
             the <xref ref="add-ch4-art-47" text="custom">preceding Article</xref>, all the values of <m>n</m> that can satisfy this
             <!-- page 537 (PDF 571) -->
-            condition, and then we shall have, in general, <m>x = ny - az</m>,<!-- As printed: az; should be cz (x = ny - cz above). Zoomed: an italic a. -->
+            condition, and then we shall have, in general, <m>x = ny - cz</m><fn xml:id="add-ch4-corrected-1">The original prints <m>az</m>, an apparent misprint for <m>cz</m>. The substitution was set up above as <m>x = ny - cz</m>, and the argument depends on the factor <m>c</m> in the terms it multiplies.</fn>,
             <m>z</m> being any integer number whatever.
         </p>
         <p>
