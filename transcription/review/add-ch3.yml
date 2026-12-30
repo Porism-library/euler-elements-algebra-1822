@@ -1,0 +1,25 @@
+entry: add-ch3
+decisions:
+  - pdf_page: 567
+    where: "Art. 45, Bachet's rule for an even number of remainders, display, second fraction"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["c", "e"]
+    note: "The full-size photograph shows an italic e with a clear crossbar under εd ± 1, the same as the e of 'e ∓ 1' at the start of the line and unlike the c under γb ± 1. The page is right; the transcription had misread it as c and now reads \\frac{\\varepsilon d \\pm 1}{e}. The mathematics agrees (with 56 and 39, δ = (5 + 1)/2 = 3), but the decision rests on what is printed. Reading mark and reader note removed."
+  - pdf_page: 568
+    where: "Art. 45, rule for an odd number of remainders, display, third fraction"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: '\frac{\varepsilon d \pm 1}{c} = \delta, \text{'
+    corrected: '\frac{\varepsilon d \pm 1}{e} = \delta, \text{'
+    prints: '$c$ in the denominator of $\frac{\varepsilon d \pm 1}{c}$'
+    means: '$e$'
+    reason: 'The pattern of the rule, set by $\frac{\zeta e \mp 1}{f}$ just before it and by the even case, divides $\varepsilon d \pm 1$ by the next remainder $e$.'
+    note: "the page clearly prints c (no eye, unlike the e of ζe on the same line); the same slip as on PDF 567"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+summary: "The transcription matches the scan. The single reviewer's two findings are the printed c for e in Bachet's rule (PDF 567 and 568). Zooms confirm that c is printed both times and the rule needs e, so both are marked as misprints for correction (CORRECTED 1 and 2), and the 'as printed' comments are removed."
