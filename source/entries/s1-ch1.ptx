@@ -2,12 +2,19 @@
 <!-- Original: I. Of Mathematics in general -->
 <chapter xml:id="s1-ch1" xmlns:xi="http://www.w3.org/2001/XInclude">
     <!-- page 1 (PDF 35) -->
-    <!-- The printed page begins with the half-title ELEMENTS OF ALGEBRA, the heading of
-         Part I (entry part-1) and the heading SECTION I. Of the different Methods of
-         calculating Simple Quantities; none of them is part of this chapter (see left-out.yml). -->
+    <!-- The printed page begins with the half-title ELEMENTS OF ALGEBRA and the heading of
+         Part I (entry part-1), which are not part of this chapter. The heading of Section I,
+         which stands over Chaps. I-XXIII, has no division in the book's structure; it opens
+         this first chapter of the Section as a paragraph (conventions.md). -->
     <!-- Articles are numbered straight through Part I; each is a paragraphs titled with its
          printed number, so that the printed number is what the reader sees. -->
     <title>Of Mathematics in general</title>
+
+    <!-- Original: SECTION I. Of the different Methods of calculating Simple Quantities.
+         (heading of Section I of Part I, printed above CHAP. I) -->
+    <p>
+        Section I. Of the different Methods of calculating Simple Quantities.
+    </p>
 
     <!-- Original: ARTICLE I. (Art. 1) -->
     <paragraphs xml:id="s1-ch1-art-1">
