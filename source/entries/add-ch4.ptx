@@ -1,8 +1,179 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: IV. General method for resolving, in Integer Numbers, Equations of two unknown Quantities, of which one does not exceed the first Degree -->
+<!-- The scan prints the heading CHAP. IV. and the title with "Equations with two unknown Quantities" (PDF 568); the title below follows the scan. -->
 <chapter xml:id="add-ch4" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>General method for resolving, in Integer Numbers, Equations of two unknown Quantities, of which one does not exceed the first Degree</title>
+    <title>General method for resolving, in Integer Numbers, Equations with two unknown Quantities, of which one does not exceed the first Degree</title>
+    <!-- page 534 (PDF 568) -->
+    <!-- Original: [APPENDIX TO CHAP. III. (in small capitals, under the title; Chap. III. of Part II) -->
     <p>
-        Not yet transcribed (printed pages 534-537).
+        [Appendix to <xref ref="p2-ch3" text="custom">Chap. III.</xref><!-- As printed: no closing bracket; add-ch3 prints [APPENDIX TO CHAP. I.] with it -->
     </p>
+
+    <!-- Original: Art. 46 -->
+    <paragraphs xml:id="add-ch4-art-46">
+        <title>46</title>
+        <p>
+            Let the general equation,
+            <md>
+                <mrow>a + bx + cy + dx^{2} + exy + gx^{2}y + fx^{3} + hx^{4} + kx^{3}y +, \text{ \&amp;c.}</mrow>
+            </md>
+            <!-- the exponent of x in kx^3y is broken in the print (PDF 568): it may be a 3 or a 2; read as 3, as in kx^3 in the denominator below -->
+            <m>= 0</m> be proposed, in which the coefficients <m>a</m>, <m>b</m>, <m>c</m>, &amp;c. are
+            given integer numbers, and <m>x</m> and <m>y</m> two indeterminate numbers,
+            which must also be integers.
+        </p>
+        <p>
+            Deducing the value of <m>y</m> from this equation, we shall have
+            <md>
+                <mrow>y = -\frac{a + bx + dx^{2} + fx^{3} + hx^{4} +, \text{ \&amp;c.}}{c + ex + gx^{2} + kx^{3} +, \text{ \&amp;c.}}</mrow>
+            </md>
+            so that the question will be reduced to finding an integer
+            number, which, when taken for <m>x</m>, makes the numerator of
+            this fraction divisible by its denominator.
+        </p>
+        <p>
+            Let us suppose
+            <md>
+                <mrow>p \amp = a + bx + dx^{2} + fx^{3} + hx^{4} +, \text{ \&amp;c.}</mrow>
+                <mrow>q \amp = c + cx + gx^{2} + kx^{3} +, \text{ \&amp;c.}</mrow>
+            </md>
+            <!-- As printed: q = c + cx + ...; the second coefficient should be e (the denominator above has c + ex + ...). Zoomed at 900 dpi: the page prints c. -->
+            and taking <m>x</m> out of both these equations by the ordinary rules
+            of Algebra, we shall have a final equation of this form,
+            <md>
+                <mrow>\mathrm{A} + \mathrm{B}p + \mathrm{C}q + \mathrm{D}p^{2} + \mathrm{E}pq + \mathrm{F}q^{2} + \mathrm{G}p^{3} +, \text{ \&amp;c.} = 0,</mrow>
+            </md>
+            <!-- the + after A has its vertical stroke broken in the print (PDF 568); read as + -->
+            where the coefficients <m>\mathrm{A}</m>, <m>\mathrm{B}</m>, <m>\mathrm{C}</m>, &amp;c. will be<!-- the e of "be" is worn and looks like c --> rational and integer
+            functions of the numbers <m>a</m>, <m>b</m>, <m>c</m>, &amp;c.
+        </p>
+        <p>
+            <!-- page 535 (PDF 569) -->
+            Now, since <m>y = -\frac{p}{q}</m>, we shall also have <m>p = -qy</m>; so
+            that by substituting this value of <m>p</m>, we shall get
+            <md>
+                <mrow>\mathrm{A} - \mathrm{B}yq + \mathrm{C}q + \mathrm{D}y^{2}q^{2} - \mathrm{E}yq^{2} + \mathrm{F}q^{2} +, \text{ \&amp;c.} = 0,</mrow>
+            </md>
+            where all the terms are multiplied by <m>q</m>, except the first, <m>\mathrm{A}</m>;
+            therefore the number <m>\mathrm{A}</m> must be divisible by the number <m>q</m>,
+            otherwise it would be impossible for the numbers <m>q</m> and <m>y</m> to
+            be both integers.
+        </p>
+        <p>
+            We shall therefore seek all the divisors of the known integer
+            number <m>\mathrm{A}</m>, and shall successively take each of these
+            divisors for <m>q</m>; from each of which suppositions we shall have
+            a determinate equation in <m>x</m>, the integer and rational roots of
+            which, if it have any, will be found by the known methods;
+            then substituting these roots for <m>x</m>, we shall see whether the
+            values of <m>p</m> and <m>q</m>, which result, are such, that <m>\frac{p}{q}</m> may be an
+            integer number. By these means, we shall certainly find all
+            the integer values of <m>x</m>, which may likewise give integer
+            values of <m>y</m> in the equation proposed.
+        </p>
+        <p>
+            Hence we see, that the number of integer solutions of such
+            equations must always be limited; but there is one case
+            which must be excepted, and which does not fall under the
+            preceding method.
+        </p>
+    </paragraphs>
+
+    <!-- Original: Art. 47 -->
+    <paragraphs xml:id="add-ch4-art-47">
+        <title>47</title>
+        <p>
+            This case is when there are no coefficients <m>e</m>, <m>g</m>, <m>k</m>, &amp;c.
+            So that we have simply,
+            <md>
+                <mrow>y = -\frac{a + bx + dx^{2} + fx^{3} + hx^{4} +, \text{ \&amp;c.}}{c}</mrow>
+            </md>
+        </p>
+        <p>
+            In order to find all the values of <m>x</m>, that will render the
+            quantity <m>a + bx + dx^{2} + fx^{3} + hx^{4} +</m>, &amp;c. divisible by the
+            quantity <m>c</m>, we must proceed as follows. Suppose we have
+            already found an integer, <m>n</m>, which satisfies this condition;
+            it is evident that every number of the form <m>n \pm \mu c</m> will
+            likewise satisfy it, <m>\mu</m> being any integer number; farther, if <m>n</m> is
+            <m>\gt \frac{c}{2}</m> (abstracting from the signs of <m>n</m> and <m>c</m>), we may always
+            determine the number <m>\mu</m>, and the sign which precedes it so,
+            that the number <m>n \pm \mu c</m>, may become <m>\lt \frac{c}{2}</m>; and it is easy
+            to perceive that this could only be done in one way, the
+            values of <m>n</m> and <m>c</m> being given; wherefore, if we express by
+            <m>n'</m> that value of <m>n \pm \mu c</m>, which is <m>\lt \frac{c}{2}</m>, and which satisfies
+            <!-- page 536 (PDF 570) -->
+            the condition in question, we shall have, in general,
+            <m>n = n' \mp \mu c</m>, <m>\mu</m> being any number whatever.
+        </p>
+        <p>
+            Whence I conclude, that if we substitute successively, in
+            the formula, <m>a + bx + dx^{2} + fx^{3} +</m>, &amp;c. instead of <m>x</m>, all the
+            integers positive, or negative, that do not exceed <m>\frac{c}{2}</m>, and if we
+            denote by <m>n'</m>, <m>n''</m>, <m>n'''</m>, &amp;c. such of those numbers as will render
+            the quantity, <m>a + bx + dx^{2} +</m>, &amp;c. divisible by <m>c</m>, all the
+            <!-- the + after a has its vertical stroke broken in the print (PDF 570); read as + -->
+            other numbers that do the same, will necessarily be included
+            in the formul&#xe6; <m>n' \pm \mu' c</m>, <m>n'' \pm \mu'' c</m>, <m>n''' \pm \mu''' c</m>, &amp;c. <m>\mu'</m>, <m>\mu''</m>, <m>\mu'''</m>,
+            &amp;c. being any integer numbers.
+        </p>
+        <p>
+            Various remarks might here be made to facilitate the finding
+            of the numbers <m>n'</m>, <m>n''</m>, <m>n'''</m>, &amp;c. but it is the more unnecessary
+            to enlarge upon this subject, as I have already had occasion
+            to treat of it, in a Memoir published among those of the
+            Academy of Berlin for the year 1768, and entitled <pubtitle>Nouvelle
+            Methode pour resoudre les Problemes indeterminés</pubtitle>.
+        </p>
+    </paragraphs>
+
+    <!-- Original: Art. 48 -->
+    <paragraphs xml:id="add-ch4-art-48">
+        <title>48</title>
+        <p>
+            I shall, however, say a word on the method of determining
+            two numbers, <m>x</m> and <m>y</m>, so that the fraction
+            <md>
+                <mrow>\frac{ay^{m} + by^{m-1}x + dy^{m-2}x^{2} + fy^{m-3}x^{3} +, \text{ \&amp;c.}}{c}</mrow>
+            </md>
+            may become an integer number, as this investigation will be
+            very useful to us in the sequel.
+        </p>
+        <p>
+            Supposing that <m>y</m> and <m>x</m> must be prime to each other, and
+            farther, that <m>y</m> must be prime to <m>c</m>, we may always make
+            <m>x = ny - cz</m>; <m>n</m> and <m>z</m> being indeterminate numbers; for,
+            considering <m>x</m>, <m>y</m>, and <m>c</m>, as given numbers, we shall have an
+            equation always resolvible in whole numbers by the method
+            of <xref ref="add-ch3" text="custom">Chap. III.</xref><!-- probably the Additions' Chap. III (add-ch3), on equations of the first degree with two unknowns -->, because <m>y</m> and <m>c</m> have no common measure, by
+            the hypothesis. Now, if we substitute this expression of <m>x</m>
+            in the quantity, <m>ay^{m} + by^{m-1}x + dy^{m-2}x^{2} +</m>, &amp;c. it will become,
+            <md>
+                <mrow>\amp (a + bn + dn^{2} + fn^{3} +, \text{ \&amp;c.})\, y^{m}</mrow>
+                <mrow>\amp - (b + 2dn + 3fn^{2} +, \text{ \&amp;c.})\, cy^{m-1}z</mrow>
+                <mrow>\amp + (d + 3fn +, \text{ \&amp;c.})\, c^{2}y^{m-2}z^{2}</mrow>
+                <mrow>\amp -, \text{ \&amp;c.}</mrow>
+            </md>
+            and it is evident, that this quantity could not be divisible by
+            <m>c</m>, unless the first term, <m>(a + bn + dn^{2} + fn^{3} +, \text{ \&amp;c.})\, y^{m}</m> were<!-- the e of "were" is broken in the print -->
+            so, since all the other terms are multiplied by <m>c</m>. Therefore,
+            as <m>c</m> and <m>y</m> are supposed to be prime to each other, the
+            quantity <m>a + bn + dn^{2} + fn^{3} +</m>, &amp;c. must itself be divisible<!-- the b of "bn" is broken in the print and looks like l -->
+            by <m>c</m>; so that we shall only have to seek, by the method of
+            the <xref ref="add-ch4-art-47" text="custom">preceding Article</xref>, all the values of <m>n</m> that can satisfy this
+            <!-- page 537 (PDF 571) -->
+            condition, and then we shall have, in general, <m>x = ny - az</m>,<!-- As printed: az; should be cz (x = ny - cz above). Zoomed: an italic a. -->
+            <m>z</m> being any integer number whatever.
+        </p>
+        <p>
+            It is proper to observe, that although we have supposed
+            the numbers <m>x</m> and <m>y</m> to be prime to each other, as well as
+            the numbers <m>y</m> and <m>c</m>, our solution is still no less general;
+            for if <m>x</m> and <m>y</m> had a common measure <m>\alpha</m>, we should only have
+            to substitute <m>\alpha x'</m> and <m>\alpha y'</m>, instead of <m>x</m> and <m>y</m>, and should
+            then consider <m>x'</m> and <m>y'</m> as prime to each other; likewise if
+            <m>y'</m> and <m>c</m> were a common measure <m>\beta</m>, we might put <m>\beta y''</m>, instead
+            of <m>y'</m>, and consider <m>y''</m> and <m>c</m> as prime to each other.
+        </p>
+    </paragraphs>
 </chapter>
