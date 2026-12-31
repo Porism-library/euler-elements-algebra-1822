@@ -1,0 +1,38 @@
+entry: additions-advertisement
+decisions:
+  - pdf_page: 499
+    where: "footnote * to 'functions' (additions-advertisement-fn-5), the two radicals"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    about: rule
+    rule: "bracketed radicand"
+    note: "The full-size photograph shows both radicals clearly: a bare radical sign with no vinculum, then a parenthesised fraction. The reading is certain; only the way of writing it is open. conventions.md leaves this form 'Not settled' for the whole book, asked.md has nothing on it yet, and no other entry yet writes it either way (page 387 prints the same form many times). The entry keeps \\surd\\left(...\\right) until the rule is chosen; either choice leaves the mathematics unchanged."
+    card:
+      ask: "Throughout the book a radical sign without a bar is followed by a bracketed expression, as here. Should we keep the sign and the brackets as printed, or write an ordinary square root with a bar over the expression?"
+      place: "footnote to 'functions', last line"
+      after: "other known quantities or numbers. Thus,"
+      box: [60, 1010, 560, 56]
+      marks: [[253, 1026, 24, 26], [429, 1026, 24, 26]]
+      ours: "$2x - a\\surd\\left(\\frac{a^2 - x^2}{3}\\right)$ and $3xy^3 + \\surd\\left(\\frac{bc + yx}{2}\\right)$; the same form occurs throughout the book, e.g. $\\surd(3n^2+1)$"
+      choices:
+        - "Keep it as printed: the bare sign and the brackets, $\\surd\\left(\\frac{a^2 - x^2}{3}\\right)$. The text stays as it is."
+        - "Write a modern square root and drop the brackets: $\\sqrt{\\frac{a^2 - x^2}{3}}$. The text changes here and everywhere else in the book."
+      suggest: A
+      why: "Keeping the sign and the brackets copies the page exactly and loses nothing; the book also prints a short bar in some places, and a bare sign keeps the two apart."
+    number: 1
+    printed_page: '465'
+    asked: https://github.com/Porism-library/euler-elements-algebra-1822/issues/10
+  - pdf_page: 499
+    where: "last paragraph, 'revive a tase for this branch'"
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'tase'
+    corrected: 'taste'
+    prints: '"tase"'
+    means: '"taste"'
+    note: "The page clearly prints 'tase'. 'taste' is the only word that fits. The old 'As printed' comment has been replaced by <!-- CORRECTED 1 -->."
+summary: "The single reviewer's finding (the bracketed radicals in footnote *) matches the page. It is left as a question because the book-wide radical convention has not been settled. The misprint 'tase' (for 'taste') on PDF 499 is marked for correction. Nothing else needed changing."
