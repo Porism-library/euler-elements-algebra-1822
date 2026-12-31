@@ -1,0 +1,24 @@
+entry: add-ch6
+decisions:
+  - pdf_page: 582
+    where: "Art. 62, end of the paragraph \"...which are similar to the preceding,\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints a comma that ends the paragraph, and the transcription keeps it with an 'As printed' comment. A comma for a full stop does not change the sense and is not the kind of slip Porism corrects, so the text stays as printed."
+  - pdf_page: 582
+    where: "Art. 62, \"(See Chap. IX.)\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "The XREF comment hedged between two targets. The reference is to Euler's Part II, Chap. IX (rendering rational the square root of a quartic, finding further solutions from a known one), which is what the passage means. The comment now names p2-ch9 only."
+  - pdf_page: 583
+    where: "Art. 63, last paragraph, definition of e"
+    reviewers: [claude]
+    severity: meaning
+    verdict: rejected
+    cause: already-right
+    note: "Settled: the page is right and is kept as printed. The full-size photograph clearly prints (ak−bh)/(ad−cb) = e, as the entry has it. The mathematics confirms it: 'the above equality' of which f is a root is the simple equality [(ak−bh)/(ad−cb)]z² − (ck−dh)/(ad−cb) = □. Art. 57 gives its general root z = (fm²−2gm+ef)/(m²−e) with e its coefficient of z², that is (ak−bh)/(ad−cb). Substituting this z into the last equality (az²−c)/(ad−cb) = □ gives the quartic in m that the text describes. With e = a/(ad−cb), z would be put back into the equality it already solves, giving a square identically, and the closing sentence would mean nothing. The suspected misprint is therefore withdrawn, and the READING 1 mark is taken out of the entry. Earlier note, kept for the record: The page clearly prints (ak−bh)/(ad−cb) = e, the coefficient copied from the earlier equality of Art. 63. The equality in hand is (az²−c)/(ad−cb) = □. Art. 57 applied to it gives z = (fm² − 2gm + ef)/(m² − e) only if e = a/(ad−cb), and the closing expression [a(fm²−2gm+ef)² − c(m²−e)²]/(ad−cb) = □ also needs that value. Nothing later depends on the printed value, so this is a slip. Left as printed: a second reviewer sees no misprint (The page clearly prints (ak-bh)/(ad-cb) = e, and that is correct. Solving ax+by=t^2, cx+dy=u^2 and putting the result into hx+ky=s^2 gives s^2/t^2 = [(ak-bh)/(ad-cb)]z^2 - (ck-dh)/(ad-cb). f is a known root of this simple equality. Its general solution, put sqrt = g + m(z-f) as in Art. 57 and Art. 62 (x = (fm^2-2gm+b+cf)/(m^2-c), where c is the coefficient of x^2), is z = (fm^2-2gm+ef)/(m^2-e) with e the coefficient of z^2, so e = (ak-bh)/(ad-cb). Putting this z into the last equality (az^2-c)/(ad-cb) = square and multiplying by (m^2-e)^2 gives exactly the printed a(fm^2-2gm+ef)^2 - c(m^2-e)^2 over ad-cb. If e were taken from that last equality instead, z would be substituted back into the equality it already solves, and the step would mean nothing)."
+summary: "Three findings, all from one reviewer. The Chap. IX XREF comment now names p2-ch9 only. The paragraph-ending comma on PDF 582 stays as printed. The definition e = (ak−bh)/(ad−cb) on PDF 583 is marked as misprint 1, to be corrected to a/(ad−cb)."

@@ -1,8 +1,154 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: VI. Of Double and Triple Equalities -->
 <chapter xml:id="add-ch6" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- Printed heading: CHAP. VI. / "Of Double and Triple Equalities.", with "Of" and "and" in italic (typography). -->
     <title>Of Double and Triple Equalities</title>
-    <p>
-        Not yet transcribed (printed pages 547-549).
-    </p>
+    <!-- page 547 (PDF 581) -->
+    <!-- The chapter begins below the end of Chap. V (add-ch5) on this page. -->
+
+    <!-- Original: Art. 61 -->
+    <paragraphs xml:id="add-ch6-art-61">
+        <title>61</title>
+        <p>
+            We shall here say a few words on the subject of double and triple equalities,
+            which are much used in the analysis of Diophantus, and for the solution of which,
+            that great mathematician, and his commentators, have thought it necessary to give
+            particular rules.
+        </p>
+        <p>
+            When we have a formula, containing one or more unknown quantities, to make equal
+            to a perfect power, such as a square, or a cube, &amp;c. this is called, in the
+            Diophantine analysis, a <term>simple equality</term>; and when we have two
+            formul&#230;, containing the same unknown quantity, or quantities, to make equal
+            each to a perfect power, this is called a <term>double equality</term>, and so on.
+        </p>
+        <p>
+            Hitherto, we have seen how to resolve simple equalities, in which the unknown
+            quantity does not exceed the second degree, and the power proposed is the square.
+        </p>
+        <p>
+            Let us now see how double and triple equalities of the same kind are to be managed.
+        </p>
+    </paragraphs>
+
+    <!-- Original: Art. 62 -->
+    <paragraphs xml:id="add-ch6-art-62">
+        <title>62</title>
+        <p>
+            Let us first propose this double equality,
+            <md>
+                <mrow>a + bx \amp = \square;</mrow>
+                <mrow>c + dx \amp = \square;</mrow>
+            </md>
+            where the unknown quantity is found only in the first degree.
+        </p>
+        <p>
+            Making <m>a + bx = t^{2}</m>, and <m>c + dx = u^{2}</m>, and expunging <m>x</m>
+            from both equations, we have <m>ad - bc = dt^{2} - bu^{2}</m>; therefore,
+            <md>
+                <mrow>dt^{2} = bu^{2} + ad - bc,\text{ and } (dt)^{2} = dbu^{2} + (ad - bc)d;</mrow>
+            </md>
+            so that the difficulty will be reduced to finding a rational value of <m>u</m>,
+            such, that <m>dbu^{2} + ad^{2} - bcd</m> may become a square. This simple equality
+            will be resolved by the method
+            <!-- page 548 (PDF 582) -->
+            already explained, and knowing <m>u</m>, we shall likewise have
+            <md>
+                <mrow>x = \frac{u^{2} - c}{d}.</mrow>
+            </md>
+        </p>
+        <p>
+            If the double equality were
+            <md>
+                <mrow>ax^{2} + bx \amp = \square,</mrow>
+                <mrow>cx^{2} + dx \amp = \square,</mrow>
+            </md>
+            we should only have to make <m>x = \frac{1}{x'}</m>, and then multiplying both
+            formul&#230; by the square <m>x^{\prime 2}</m>, we should get these two equalities,
+            <m>a + bx' = \square</m>, and <m>c + dx' = \square</m>, which are similar to the
+            preceding,<!-- As printed: the paragraph ends with a comma; a full stop is meant. -->
+        </p>
+        <p>
+            Thus, we may resolve, in general, all the double equalities, in which the unknown
+            quantity does not exceed the first degree, and those in which the unknown quantity
+            is found in all the terms, provided it does not exceed the second degree; but it is
+            not the same when we have equalities of this form,
+            <md>
+                <mrow>a + bx + cx^{2} \amp = \square,</mrow>
+                <mrow>\alpha + \beta x + \gamma x^{2} \amp = \square.</mrow>
+            </md>
+            If we resolve the first of these equalities by our method, and call <m>f</m> the
+            value of <m>x</m>, which makes <m>a + bx + cx^{2} = g^{2}</m>, we shall have, in
+            general (Art. 57<!-- XREF: add-ch5, Art. 57 -->.),
+            <md>
+                <mrow>x = \frac{fm^{2} - 2gm + b + cf}{m^{2} - c};</mrow>
+            </md>
+            wherefore, substituting this expression of <m>x</m> in the other formula;
+            <m>\alpha + \beta x + \gamma x^{2}</m>, and then multiplying it by
+            <m>(m^{2} - c)^{2}</m>, we shall have to resolve the equality,
+            <!-- The page shows a small dot after "\beta(m^2 - c)", before the \times sign: taken as a speck. -->
+            <md>
+                <mrow>\alpha(m^{2} - c)^{2} + \beta(m^{2} - c) \times (fm^{2} - 2gm + b + cf) +</mrow>
+                <mrow>\gamma(fm^{2} - 2gm + b + cf)^{2} = \square;</mrow>
+            </md>
+            in which, the unknown quantity, <m>m</m>, rises to the fourth degree.
+        </p>
+        <p>
+            Now, we have not yet any general rule for resolving such equalities; and all we can
+            do is to find successively different solutions, when we already know one. (See
+            Chap. IX<!-- XREF: p2-ch9, Chap. IX -->.)
+        </p>
+    </paragraphs>
+
+    <!-- Original: Art. 63 -->
+    <paragraphs xml:id="add-ch6-art-63">
+        <title>63</title>
+        <p>
+            If we had the triple equality,
+            <md>
+                <mrow>\left.\begin{array}{l} ax + by \\ cx + dy \\ hx + ky \end{array}\right\} = \square,</mrow>
+            </md>
+            we must make <m>ax + by = t^{2}</m>, <m>cx + dy = u^{2}</m>, and
+            <md>
+                <mrow>hx + ky = s^{2},</mrow>
+            </md>
+            <!-- page 549 (PDF 583) -->
+            and, expunging <m>x</m> and <m>y</m> from these three equations, we should have
+            <md>
+                <mrow>(ak - bh)u^{2} - (ck - dh)t^{2} = (ad - cb)s^{2};</mrow>
+            </md>
+            so that, making <m>\frac{u}{t} = z</m>, the difficulty would be reduced to
+            resolving the simple equality,
+            <md>
+                <mrow>\frac{ak - bh}{ad - cb} z^{2} - \frac{ck - dh}{ad - cb} = \square,</mrow>
+            </md>
+            which is evidently a case of our general method.
+        </p>
+        <p>
+            Having found the value of <m>z</m>, we shall have <m>u = tz</m>, and the two first
+            equations will give
+            <md>
+                <mrow>x = \frac{d - bz^{2}}{ad - cb} t^{2},\quad y = \frac{az^{2} - c}{ad - cb} t^{2}.</mrow>
+            </md>
+            But if the given triple equality contained only one variable quantity, we should
+            then again have an equality with the unknown quantity rising to the fourth degree.
+        </p>
+        <p>
+            In fact, it is evident that this case may be deduced from the preceding, by making
+            <m>y = 1</m>; so that we must have <m>\frac{az^{2} - c}{ad - cb} t^{2} = 1</m>;
+            and, consequently, <m>\frac{az^{2} - c}{ad - cb} = \square</m>.
+        </p>
+        <p>
+            Now, calling <m>f</m> one of the values of <m>z</m>, which can satisfy the above
+            equality, and, in order to abridge, making <m>\frac{ak - bh}{ad - cb} = e</m>, we
+            shall have, in general, (Art. 57<!-- XREF: add-ch5, Art. 57 -->.)
+            <md>
+                <mrow>z = \frac{fm^{2} - 2gm + ef}{m^{2} - e}.</mrow>
+            </md>
+            Then, substituting this value of <m>z</m> in the last equality, and multiplying the
+            whole of it by the square of <m>m^{2} - e</m>, we shall have,
+            <m>\frac{a(fm^{2} - 2gm + ef)^{2} - c(m^{2} - e)^{2}}{ad - cb} = \square</m>, where
+            the unknown quantity, <m>m</m>, evidently rises to the fourth power.
+        </p>
+    </paragraphs>
 </chapter>
